@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 import argparse
 import logging
 import sys
@@ -87,7 +86,7 @@ Note:
 
     except Exception as e:
         if args.verbose:
-            logger.exception("Search failed: %s", e)
+            logger.exception("Search failed")
         else:
             logger.error("Search failed: %s", e)
         sys.exit(1)
