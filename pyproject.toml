@@ -19,6 +19,8 @@ classifiers = [
 ]
 dependencies = [
     "auggie-sdk>=0.1.12",
+    # auggie-sdk still imports ACP helpers removed in 1.0.
+    "agent-client-protocol<1",
 ]
 
 [project.urls]
